@@ -1,3 +1,3 @@
 Welcome to the GESPRO_Teoria wiki!
 
-PD: Para ver las imagenes ir al respectivo capítulo
+PD: Para ver las imágenes ir a su respectivo capítulo.
