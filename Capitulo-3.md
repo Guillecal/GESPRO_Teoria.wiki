@@ -13,10 +13,15 @@ Pregunta 1. Marque las correctas.
 
 
 Pregunta 2. Une números con letras.
+
     1. Revision de las iteraciones. d)
+
     2. Desarrollo incremental. a)
+
     3. Desarrollo evolutivo. c)
+
     4. Auto-Organización. b)
+
     5. Colaboración. e)
 
     a) Implica que al final de cada iteración se dispone de una parte operativa.
