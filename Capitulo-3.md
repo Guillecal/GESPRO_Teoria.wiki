@@ -2,10 +2,15 @@
 PREGUNTAS:
 
 Pregunta 1. Marque las correctas.
+
     a) Las revisiones de SCRUM pueden ser de planificación, seguimiento y de revisión. Es correcta.
+
     b) Las revisiones de SCRUM pueden ser de planificación, seguimiento y de análisis. Incorrecta porque no hay fase de análisis como tal en SCRUM.
-    c) Los elementos de SCRUM son la pila de producto, la pila de sprint y el incremento. Es correcta. 
+
+    c) Los elementos de SCRUM son la pila de producto, la pila de sprint y el incremento. Es correcta.
+ 
     d) Los elementos de SCRUM son la pila de producto, la pila de sprint y la pila diaria. Incorrecta porque no existe una pila diaria ya que cada persona es la que organiza su día.
+
 
 Pregunta 2. Une números con letras.
     1. Revision de las iteraciones. d)
