@@ -1,3 +1,6 @@
+ESQUEMA:
+
+![](http://i.imgur.com/WWHAhnP.jpg)
 
 PREGUNTAS:
 
@@ -30,5 +33,13 @@ Pregunta 2. Une números con letras.
     d) Al finalizar un sprint se lleva a cabo una revisión con las personas implicadas en el proyecto.
     e) Cada miembro del equipo colabora de forma abierta con los demás.
 
-Pregunta 3. ¿Cómo se clasifican a las personas que intervienen o tienen relacion con el proyecto?
+Pregunta 3. ¿Cómo se clasifican a las personas que intervienen o tienen relación con el proyecto?
+
     a) 2 grupos: comprometidos e implicados. Es correcta.
+
+    b) 2 grupos: directivos y subordinados. Incorrecta porque no hay jefes en SCRUM.
+
+    c) 3 grupos: directivos subordinados y accionistas. Misma conclusión que la anterior.
+
+    d) 2 grupos: cerdos y pollos. Incorrecta porque sería cerdos y gallinas, los comprometidos e implicados respectivamente.
+
