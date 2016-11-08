@@ -1,6 +1,6 @@
 ESQUEMA:
 
-![](http://i.imgur.com/WWHAhnP.jpg)
+![](http://i.imgur.com/mgsPCV3.jpg)
 
 PREGUNTAS:
 
