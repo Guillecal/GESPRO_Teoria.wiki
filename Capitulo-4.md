@@ -10,8 +10,11 @@ Pregunta 1. Señala cual de estas afirmaciones son ciertas:
 
 Pregunta 2. Une cada responsabilidad con su persona encargada.
 1. Responsabilidad de funcionamiento de Scrum.
+
 2. Responsabilidad de gestión de producto.
+
 3. Responsabilidad de auto-organización.
+
 
 a) Product owner
 b) Scrum Master
