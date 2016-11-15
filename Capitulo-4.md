@@ -1,11 +1,11 @@
 PREGUNTAS:
 
 **Pregunta 1. Señala cual de estas afirmaciones son ciertas:**
-* El propietario del producto es la persona que toma las decisiones del cliente.
-* Un grupo de personas asumen las responsabilidades de gestión del producto, representando así el grupo al cliente.
-* El propietario del producto es el responsable del funcionamiento de Scrum en el proyecto.
-* El propietario del producto debe conocer el entorno, las necesidades y el objetivo del cliente.
-* El propietario del producto decide qué se pone y qué se quita de la pila del producto, la prioridad de las funcionalidades y cómo será el resultado final.
+* El propietario del producto es la persona que toma las decisiones del cliente. Verdadero
+* Un grupo de personas asumen las responsabilidades de gestión del producto, representando así el grupo al cliente. Falso, porque esa responsabilidad recae sobre una unica persona.
+* El propietario del producto es el responsable del funcionamiento de Scrum en el proyecto. Falso, esta responsanilidad recae sobre Srum Manager/ Team Leader.
+* El propietario del producto debe conocer el entorno, las necesidades y el objetivo del cliente. Verdadero
+* El propietario del producto decide qué se pone y qué se quita de la pila del producto, la prioridad de las funcionalidades y cómo será el resultado final. Verdadero
 
 
 **Pregunta 2. Une cada responsabilidad con su persona encargada.**
@@ -26,7 +26,7 @@ PREGUNTAS:
 
 Soluciones: 1-b  2-a  3-c
 
-Pregunta 3. Indica cual de las siguientes opciones pertenece a los requisitos de un buen equipo:
+**Pregunta 3. Indica cual de las siguientes opciones pertenece a los requisitos de un buen equipo:**
 
 *Todos los miembros participan en las decisiones. Verdadero
 
