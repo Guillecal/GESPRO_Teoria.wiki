@@ -1,6 +1,6 @@
 PREGUNTAS:
 
-Pregunta 1. Señala cual de estas afirmaciones son ciertas:
+**Pregunta 1. Señala cual de estas afirmaciones son ciertas:**
 * El propietario del producto es la persona que toma las decisiones del cliente.
 * Un grupo de personas asumen las responsabilidades de gestión del producto, representando así el grupo al cliente.
 * El propietario del producto es el responsable del funcionamiento de Scrum en el proyecto.
@@ -8,12 +8,7 @@ Pregunta 1. Señala cual de estas afirmaciones son ciertas:
 * El propietario del producto decide qué se pone y qué se quita de la pila del producto, la prioridad de las funcionalidades y cómo será el resultado final.
 
 
-
-
-
-
-
-Pregunta 2. Une cada responsabilidad con su persona encargada.
+**Pregunta 2. Une cada responsabilidad con su persona encargada.**
 
 1. Responsabilidad de funcionamiento de Scrum.
 
