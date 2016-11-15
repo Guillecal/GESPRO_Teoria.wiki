@@ -39,4 +39,4 @@ Soluciones: 1-b  2-a  3-c
 *Critican las tareas de los compañeros para decidir quien es la carga y darles menos trabajo. Falso
 
 
-![](http://imgur.com/a/DZRmp)
+![](http://i.imgur.com/undefined.jpg)
