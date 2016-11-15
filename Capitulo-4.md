@@ -25,3 +25,15 @@ PREGUNTAS:
 
 
 Soluciones: 1-b  2-a  3-c
+
+Pregunta 3. Indica cual de las siguientes opciones pertenece a los requisitos de un buen equipo:
+
+*Todos los miembros participan en las decisiones. Verdadero
+
+*El equipo realiza reuniones de relajaciones mensuales. Falso
+
+*Todos conocen el modelo de trabajo con Scrum. Verdadero
+
+*Aportan y colaboran con el propietario del producto en el desarrollo de la pila del producto. Verdadero
+
+*Critican las tareas de los compañeros para decidir quien es la carga y darles menos trabajo. Falso
