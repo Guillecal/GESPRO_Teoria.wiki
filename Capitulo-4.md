@@ -9,6 +9,7 @@ Pregunta 1. Señala cual de estas afirmaciones son ciertas:
 
 
 Pregunta 2. Une cada responsabilidad con su persona encargada.
+
 1. Responsabilidad de funcionamiento de Scrum.
 
 2. Responsabilidad de gestión de producto.
