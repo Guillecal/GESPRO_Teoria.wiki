@@ -7,7 +7,8 @@ Selecciona  la correcta:
 
 Pregunta: asociar
 
-    Gráfico producto                                        Práctica ágil para reducir las dificultades habituales en las                                                                     reuniones de trabajo para planificación por juicio de expertos
+    Gráfico producto                                        Práctica ágil para reducir las dificultades habituales en 
+reuniones de trabajo para planificación por juicio de expertos
 
     Gráfico avance
 
