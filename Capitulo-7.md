@@ -17,6 +17,9 @@ Asociar estas expresiones con sus definiciones:
 ¿Como se ha estimado el trabajo de este sprint respecto a la cantidad de trabajo requerido?:
 
 a) Sobrestimado
+
 b) Subestimado
+
 c) Estimación correcta
+
 d) Este gráfico no representa la estimación
