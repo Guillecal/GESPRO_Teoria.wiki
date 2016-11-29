@@ -16,7 +16,7 @@ Asociar estas expresiones con sus definiciones:
 
 ¿Como se ha estimado el trabajo de este sprint respecto a la cantidad de trabajo requerido?:
 
-![](https://postimg.org/image/kvu8fxvdf/)
+![](https://s13.postimg.org/3vbc79ic7/Foto.png)
 
 a) Sobrestimado
 
