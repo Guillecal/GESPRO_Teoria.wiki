@@ -5,11 +5,18 @@ Selecciona  la correcta:
   - Se utiliza el termino eficiencia cuando se basa en tiempos teóricos         -Ese es velocidad
 
 
-Pregunta: asociar
+Asociar estas expresiones con sus definiciones:
 
-    Gráfico producto                                        Práctica ágil para reducir las dificultades habituales en reuniones de trabajo para planificación por juicio de expertos
+    Gráfico producto                                        Práctica ágil para reducir las dificultades habituales en reuniones de trabajo para planificación por juicio de expertos.
 
-    Gráfico avance
+    Gráfico avance                                          Muestra en un vistazo el plan general de desarrollo del producto.
 
-    Estimación de poder
+    Estimación de poder                                     Herramienta ágil que monitoriza el ritmo de trabajo (normalmente de un sprint).
 
+
+¿Como se ha estimado el trabajo de este sprint respecto a la cantidad de trabajo requerido?:
+
+a) Sobrestimado
+b) Subestimado
+c) Estimación correcta
+d) Este gráfico no representa la estimación
