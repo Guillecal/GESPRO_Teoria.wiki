@@ -3,7 +3,7 @@ Esquema:
 
 Preguntas:
 
-1. ¿Cuál o cuales de estos principios soporta y favorece Kanban?
+1- ¿Cuál o cuales de estos principios soporta y favorece Kanban?
 
 a) Comunicación directa
 
@@ -14,7 +14,7 @@ c) Cultura de colaboración
 d) Reduce la carga de trabajo. (Falsa, distribuye la carga de trabajo)
 
 
-2. Selecciona las opciones correctas
+2- Selecciona las opciones correctas
 
 a) Un valor WIP demasiado bajo produce tiempos muertos
 
@@ -24,7 +24,7 @@ c) WIP es la forma de denominar al número de tareas acabadas.(Falso, denomina l
 
 d) Al usar un sistema Kanban el concepto de sprint gana importancia.(Falso, no gana importancia)
 
-3. Señala las correctas:
+3- Señala las correctas:
 
 a) Kanban es una técnica de control visual.
 
