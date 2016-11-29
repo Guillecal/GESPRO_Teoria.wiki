@@ -1,3 +1,5 @@
+![](https://s22.postimg.org/e83euyqv5/Captura.png)
+
 Selecciona  la correcta:
   - Medir el trabajo realizado es una métrica ágil.                             -No es
   - El tiempo real equivale a la jornada laboral.                               -Correcta
