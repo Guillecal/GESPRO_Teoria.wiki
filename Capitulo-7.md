@@ -3,7 +3,7 @@
 Selecciona  la correcta:
   - Medir el trabajo realizado es una métrica ágil.                             -No es
   - El tiempo real equivale a la jornada laboral.                               -Correcta
-  - La fortuna de la velocidad es V=Tiempo/Trabajo.                             -Trabajo/tiempo
+  - La formula de la velocidad es V=Tiempo/Trabajo.                             -Trabajo/tiempo
   - Se utiliza el termino eficiencia cuando se basa en tiempos teóricos         -Ese es velocidad
 
 
@@ -20,7 +20,7 @@ Asociar estas expresiones con sus definiciones:
 
 ![](https://s13.postimg.org/3vbc79ic7/Foto.png)
 
-a) Sobrestimado
+a) Sobrestimado (verdadera)
 
 b) Subestimado
 
