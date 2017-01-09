@@ -14,7 +14,7 @@
 - Es una reunión informativa sin el objetivo de tomar decisiones.
 
 3 ¿Qué afirmaciones sobre el formato de la reunión de planificación son verdaderas?
-- La reunión se divide en dos partes.
-- La reunión se divide en tres partes. <-
-- La primera parte dura de una a cuatro horas.
+- La reunión se divide en dos partes.  <-
+- La reunión se divide en tres partes.
+- La primera parte dura de una a cuatro horas. <-
 - La segunda parte puede alargarse hasta al final de la jornada. <-
